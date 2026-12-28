@@ -97,5 +97,5 @@ def test_const_values():
     from custom_components.datadis.const import DOMAIN, DEFAULT_ENERGY_PRICE_P1
 
     assert DOMAIN == "datadis"
-    assert DEFAULT_ENERGY_PRICE_P1 \u003e 0
+    assert DEFAULT_ENERGY_PRICE_P1 > 0
     assert isinstance(DEFAULT_ENERGY_PRICE_P1, float)
